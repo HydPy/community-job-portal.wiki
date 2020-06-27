@@ -16,11 +16,17 @@ This project is about creating a community job platform which will be integrated
 * TBA
 * TBA
 ### CJP Web App
+Details coming soon
 ### Job posts through Bots
+Details coming soon
 ### Job Listings
+Details coming soon
 ### Candidate profiles
-### Candidate recommendation engine - Recommendation engine would be responsible to notify the right candidates about the job posted which is matching to their profiles. This engine shall work on data available in the list of job postings and recommend candidates profiles based on some intelligence and then email service or bots shall notify such candidates about the same
-Job Validation Engine - The idea of a job validation engine is to validate data given in job post and would be the primary service responsible to avoid spam and duplicates.
+Details coming soon
+### Candidate recommendation engine
+Recommendation engine would be responsible to notify the right candidates about the job posted which is matching to their profiles. This engine shall work on data available in the list of job postings and recommend candidates profiles based on some intelligence and then email service or bots shall notify such candidates about the same
+### Job Validation Engine 
+The idea of a job validation engine is to validate data given in job post and would be the primary service responsible to avoid spam and duplicates.
 ### Email Microservice - Sending email notification would be a crucial part of CJP, but since this a common use case, so we may look for an already available open-source alternative
 
 CJP ==  Community Job Portal
